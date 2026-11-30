@@ -3,7 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/ArrayList/ArrayList.iml" filepath="$PROJECT_DIR$/ArrayList/ArrayList.iml" />
-      <module fileurl="file://$PROJECT_DIR$/LinkedList/HashMap/HashMap.iml" filepath="$PROJECT_DIR$/LinkedList/HashMap/HashMap.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HashMap/HashMap.iml" filepath="$PROJECT_DIR$/HashMap/HashMap.iml" />
+      <module fileurl="file://$PROJECT_DIR$/KeyboardInput/KeyboardInput.iml" filepath="$PROJECT_DIR$/KeyboardInput/KeyboardInput.iml" />
       <module fileurl="file://$PROJECT_DIR$/LinkedList/LinkedList.iml" filepath="$PROJECT_DIR$/LinkedList/LinkedList.iml" />
       <module fileurl="file://$PROJECT_DIR$/algorithms-data-structures-java-2026.iml" filepath="$PROJECT_DIR$/algorithms-data-structures-java-2026.iml" />
     </modules>
